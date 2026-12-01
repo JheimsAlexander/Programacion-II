@@ -41,9 +41,8 @@ Este repositorio reúne las prácticas de programación desarrolladas actividad 
 
 **Python en Google Colab**
 
-Cuaderno en línea: [Abrir en Google Colab](https://colab.research.google.com/drive/13t5rxzoeIO8_gtbCozVDMQFt9xTPJQYS?usp=sharing)
+Cuaderno en línea: [Google Colab](https://colab.research.google.com/drive/13t5rxzoeIO8_gtbCozVDMQFt9xTPJQYS?usp=sharing)
 
-Ejecutar cada celda con **Shift+Enter**.
 
 
 
