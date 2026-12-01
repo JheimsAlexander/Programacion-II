@@ -1,0 +1,12 @@
+<Solution>
+  <Project Path="Actividad01/Actividad01.csproj" />
+  <Project Path="Actividad02/Actividad02.csproj" />
+  <Project Path="Actividad03/Actividad03.csproj" />
+  <Project Path="Actividad04/Actividad04.csproj" />
+  <Project Path="Actividad05/Actividad05.csproj" />
+  <Project Path="Actividad06/Actividad06.csproj" />
+  <Project Path="Actividad07/Actividad07.csproj" />
+  <Project Path="Actividad08/Actividad08.csproj" />
+  <Project Path="Actividad09/Actividad09.csproj" />
+  <Project Path="Actividad10/Actividad10.csproj" />
+</Solution>
